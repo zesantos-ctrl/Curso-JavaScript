@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: rgb(105, 105, 173);
+            color: white;
+            font: normal 25pt Arial;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Olá, mundo!</h1>
+    <p>Já me livrei da maldição!!</p>
+
+    <script>
+        var n1 = Number.parseInt(window.prompt('Digite uma numero: '))
+        var n2 = Number.parseInt(window.prompt('Digite outro numero: '))
+        var soma = n1 + n2
+        window.alert(`A soma entre ${n1} e ${n2} é igual a: ` + soma)//Concatenção
+        // (number + number) para adição 
+        // (String + String) para concatenação
+
+        /*
+        Formatando:
+        var s = 'JavaScript'
+        'Eu estou aprendendo s' //Não faz interpolação
+        'Eu estou aprendendo' + s //usa concatenação
+       `Estou aprendendo ${s}` //usa tamplate string
+        
+       s.length //Quantos caracteres a string tem 
+       s.toUpperCase() //Tudo para 'MAIÚSCULAS'
+       s.toLowerCase() /Tudo para 'minúsculas'
+
+       var n1 = 1543.5
+       n1
+       n1.toFixed(2)
+        */
+    </script>
+</body>
+
+</html>
